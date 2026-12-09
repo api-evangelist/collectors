@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Collectors (Collectors Holdings, Inc.) is the parent company behind PSA, PCGS, Beckett, SGC, Card Ladder, and Collectors vault and financial services — the infrastructure powering trust, authentication, grading, vaulting, and marketplace services for trading cards, coins, currency, and memorabilia. Its PSA brand publishes a public developer API for certificate verification, grading order and submission tracking, and population reports, secured with Bearer access tokens.
+Collectors Holdings, Inc. operates as the parent company for a portfolio of collectible‑focused brands, including PSA, PCGS, Beckett, SGC, and Card Ladder.  The organization provides infrastructure that underpins authentication, grading, vaulting, and marketplace services for trading cards, coins, currency, and other memorabilia.  Through its PSA brand, Collectors offers a public developer API that enables certificate verification, grading order submission, and access to population reports, secured via Bearer tokens.  The company’s website presents its brands, leadership, values, news, and career opportunities, emphasizing its role in powering trust, security, and opportunity within the collectibles ecosystem.
 
 **Areas:** Company · Marketplace · Collectibles · Authentication · Grading · Trading Cards · Verification
 
@@ -92,17 +92,39 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Collectors Agentic Access](https://apis.io/agentic-access/collectors/collectors-agentic-access/)
 
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [CertFileAppendModel](https://apis.io/schemas/collectors/collectors-cert-file-append-model/)
+- [OrderProgress](https://apis.io/schemas/collectors/collectors-order-progress/)
+- [PSASpecPopulationModel](https://apis.io/schemas/collectors/collectors-psaspec-population-model/)
+- [PublicCertificationModel](https://apis.io/schemas/collectors/collectors-public-certification-model/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Collectors Context](https://apis.io/jsonld/collectors/collectors-context/)
+
 #### Collections (1)
 
 Postman and Open Collection request collections.
 
 - [PSA Public PSA Public API Methods API](https://apis.io/collections/collectors/open-collectors-psa-public-api-methods-api/)
 
-#### Overlays (1)
+#### Overlays (2)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Collectors Overlay](https://apis.io/overlays/collectors/collectors-overlay/)
 - [Collectors Psa Overlay](https://apis.io/overlays/collectors/collectors-psa-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Collectors API Rules](https://apis.io/rules/collectors/collectors-rules/)
 
 #### Security (2)
 
@@ -117,6 +139,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.collectors.com)
 - [Documentation](https://www.psacard.com/publicapi/documentation)
+- [Getting started](https://developer.collectors.com/getting-started)
 - [API reference](https://api.psacard.com/publicapi/swagger)
 - [Sign up](https://www.psacard.com/publicapi)
 - [Blog](https://blog.collectors.com)
@@ -125,18 +148,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 33.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 38.6 |
-| Contract governance | 4.5 |
+| Contract quality | 46.7 |
+| Contract governance | 18.2 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 42.3 |
-| Access clarity | 34.2 |
+| Access clarity | 42.6 |
 
-**Agent readiness 24.4** — agent-aware
+**Agent readiness 25.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -159,8 +182,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.3** — Payments
+**Regulatory alignment 17.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/collectors/](https://apis.io/providers/collectors/).
 
